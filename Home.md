@@ -1,6 +1,8 @@
 
 <h1>
+<strong>
 Welcome to the rms-ui wiki!
+</strong>
 </h1>
 
 ```
