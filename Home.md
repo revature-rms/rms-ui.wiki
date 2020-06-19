@@ -9,6 +9,8 @@ Instructions for booting the RMS-UI using Git Bash:
    cd rms-ui
    To start:
       npm start
+   To build:
+      npm run build
 
 To login, we currently use the auth-service microservice. To allow the API to recognize the 
 auth-service, you will need to boot:
