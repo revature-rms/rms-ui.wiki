@@ -33,8 +33,6 @@ using mvn spring-boot:run.
 To populate tables relating to employees, you will need to boot 
    employee-service
 using mvn spring-boot:run
-
-Currently, search service is not integrated with the UI. 
 ```
 
 **Created: 6/19/2020** <br>
