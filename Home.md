@@ -31,5 +31,5 @@ using mvn spring-boot:run
 Currently, search service is not integrated with the UI. 
 ```
 
-
+**Created: 6/19/2020**
 **Updated 6/19/2020 (6 days before Batch 2's showcase)**
