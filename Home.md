@@ -6,6 +6,10 @@ Welcome to the rms-ui wiki!
 </h1>
 
 ```
+Please note that at the time of writing this, the most up-to-date 
+development branch is pre-dev. This may be changed to the dev branch
+by the time our application is passed on to the next batch.
+
 Instructions for booting the RMS-UI using Git Bash:
    git clone <this repository>
    cd rms-ui
